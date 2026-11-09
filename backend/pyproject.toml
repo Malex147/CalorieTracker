@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "calorie-tracker"
+version = "0.1.0"
+description = "Personal nutrition tracking application"
+requires-python = ">=3.14,<3.15"
+dependencies = []
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["calorie_tracker*"]
+
+[project.optional-dependencies]
+dev = [
+    "pytest"
+]
