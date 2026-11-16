@@ -1,7 +1,7 @@
 import math
 from datetime import datetime
 
-from calorie_tracker.nutrition import (
+from calorie_tracker.domain import (
     Food,
     Nutrition,
     FoodLog,
