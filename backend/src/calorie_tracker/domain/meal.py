@@ -49,9 +49,6 @@ class Meal:
         if not isinstance(self.meal_type, MealType):
             raise ValueError("Invalid meal type")
 
-        if not isinstance(initial_nutrition, Nutrition):
-            raise TypeError("Expected a Nutrition instance")
-
         if self.meal_type == MealType.DETAILED:
             if not self.food_logs:
                 raise ValueError(
