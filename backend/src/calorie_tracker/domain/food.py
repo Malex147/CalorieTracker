@@ -6,12 +6,12 @@ from calorie_tracker.domain.nutrition import Nutrition
 
 @dataclass
 class Food:
-    id: int
+    id: int | None
     name: str
     nutrition_per_100g: Nutrition
 
     def __post_init__(self):
-        if self.id <= 0:
+        if self.id is not None and self.id <= 0:
             raise ValueError("Food ID must be positive")
 
         if not self.name.strip():
